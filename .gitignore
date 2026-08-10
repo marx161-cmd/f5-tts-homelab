@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+audio_out/
+test_output*.wav
+*.pyc
+voices/*.wav
+voices/*.txt
