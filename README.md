@@ -51,3 +51,10 @@ F5TTS_v1_Base (1250000 steps), running on ROCm 7.2 / HIP. Model files cached at
 
 The Pixel runs `tts-daemon.sh` (from Termux boot) which uses `libcybersyn-mqtt.so sub`
 to listen on `l/tts/result` and plays audio URLs via `ffplay`.
+
+## Credits & licence
+
+- [F5-TTS](https://github.com/SWivid/F5-TTS) (Yushen Chen et al.) does the actual synthesis. Its code is MIT; the
+  pretrained F5-TTS weights are **CC-BY-NC-4.0** (non-commercial) — check their repo before using them.
+- No voice samples are included: put your own `voices/<name>.wav` + `.txt` there.
+- This server code: GPL-3.0-or-later (see `LICENSE`). Homelab proof of concept, not maintained.
